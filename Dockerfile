@@ -11,5 +11,5 @@ WORKDIR /app
 COPY --from=builder /app/server   .
 COPY --from=builder /app/producer .
 EXPOSE 8080
-# Override CMD per service in docker-compose.yml
+
 CMD ["./server"]
