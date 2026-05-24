@@ -1,0 +1,24 @@
+
+# Go
+*.test
+*.out
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+
+# Переменные окружения
+.env
+.env.local
+
+# Логи
+*.log
+
+INTERVIEW_PREP.md
+
+Додаров Александр.Backend-разработчик GO. Поиск Ранжирование.md
